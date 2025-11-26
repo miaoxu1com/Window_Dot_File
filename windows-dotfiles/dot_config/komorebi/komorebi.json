@@ -1,0 +1,149 @@
+{
+  "app_specific_configuration_path": "$Env:USERPROFILE/.config/komorebi/applications.yaml",
+  "border": true,
+  "border_colours": {
+    "monocle": "#F9E2AF",
+    "single": "#B4BEFE",
+    "stack": "#CBA6F7",
+    "unfocused": "#585B70"
+  },
+  "cross_monitor_move_behaviour": "Insert",
+  "border_padding": 0,
+  "border_offset": -2,
+  "border_width": 5,
+  "transparency": false,
+  "transparency_alpha": 200,
+  "default_container_padding": 0,
+  "default_workspace_padding": 0,
+  "manage_rules": [
+    {
+      "id": "Messenger.exe",
+      "kind": "Exe"
+    },
+    {
+      "id": "MicrosoftWhiteboard.exe",
+      "kind": "Exe"
+    }
+  ],
+  "float_rules": [
+    {
+      "id": "Authy Desktop.exe",
+      "kind": "Exe",
+      "matching_strategy": "Equals"
+    },
+    {
+      "id": "Cloudflare WARP.exe",
+      "kind": "Exe",
+      "matching_strategy": "Equals"
+    },
+    {
+      "id": "Photoshop.exe",
+      "kind": "Exe"
+    },
+    {
+      "id": "Illustrator.exe",
+      "kind": "Exe"
+    },
+    {
+      "id": "vmware.exe",
+      "kind": "Exe"
+    }
+    // {
+    //   "id": "obs64.exe",
+    //   "kind": "Exe"
+    // }
+  ],
+  "monitors": [
+    {
+      "workspaces": [
+        {
+          "name": "0",
+          "layout": "BSP"
+        },
+        {
+          "layout": "BSP",
+          "name": "1",
+          "workspace_rules": [
+            {
+              "id": "explorer.exe",
+              "kind": "Exe"
+            }
+          ]
+        },
+        {
+          "name": "2",
+          "layout": "BSP"
+        },
+        {
+          "name": "3",
+          "layout": "BSP"
+        },
+        {
+          "name": "4",
+          "layout": "BSP"
+        },
+        {
+          "name": "5",
+          "layout": "BSP"
+        },
+        {
+          "name": "6",
+          "workspace_rules": [
+            {
+              "id": "devenv.exe",
+              "kind": "Exe"
+            },
+            {
+              "id": "Code.exe",
+              "kind": "Exe"
+            }
+          ]
+        },
+        {
+          "name": "7",
+          "workspace_rules": [
+            {
+              "id": "obs64.exe",
+              "kind": "Exe"
+            },
+            {
+              "id": "obs32.exe",
+              "kind": "Exe"
+            }
+          ]
+        },
+        {
+          "name": "8",
+          "layout": "BSP",
+          "workspace_rules": [
+            {
+              "id": "vlc.exe",
+              "kind": "Exe"
+            },
+            {
+              "id": "Spotify.exe",
+              "kind": "Exe"
+            }
+          ]
+        },
+        {
+          "name": "9",
+          "workspace_rules": [
+            {
+              "id": "Messenger.exe",
+              "kind": "Exe"
+            },
+            {
+              "id": "zalo.exe",
+              "kind": "Exe"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mouse_follows_focus": false,
+  "resize_delta": 20,
+  "window_hiding_behaviour": "Cloak",
+  "$schema": "https://raw.githubusercontent.com/LGUG2Z/komorebi/v0.1.29/schema.json"
+}

@@ -1,0 +1,88 @@
+##########################################
+
+# CONFIG
+
+["AppData/Local/nvim"]
+type = "git-repo"
+url = "git@github.com:KevinNitroG/nvim.git"
+
+# ["AppData/Local/LazyVim"]
+# type = "git-repo"
+# url = "git@github.com:KevinNitroG/LazyVim-Starter.git"
+
+# ["AppData/Local/NvChad"]
+# type = "git-repo"
+# url = "git@github.com:KevinNitroG/NvChad-Starter.git"
+
+["AppData/Roaming/alacritty/catppuccin-alacritty"]
+type = "git-repo"
+url = "https://github.com/catppuccin/alacritty.git"
+
+[".config/cursor/Windows-11-Cursor-by-rosea92"]
+type = "git-repo"
+url = "https://github.com/YT-Advanced/Windows-11-Cursor-by-rosea92.git"
+
+[".config/wakatime/posh-wakatime"]
+type = "git-repo"
+url = "https://github.com/Gravifer/posh-wakatime.git"
+
+# [".config/windows-terminal/windows-terminal-shaders"]
+# type = "git-repo"
+# url = "https://github.com/Hammster/windows-terminal-shaders.git"
+# 
+[".config/komorebi/applications.yaml"]
+type = "file"
+url = "https://raw.githubusercontent.com/LGUG2Z/komorebi-application-specific-configuration/master/applications.yaml"
+
+[".config/komorebi/komorebic.lib.ahk"]
+type = "file"
+url = "https://raw.githubusercontent.com/LGUG2Z/komorebi/master/komorebic.lib.ahk"
+
+[".config/yazi/theme.toml"]
+type = "file"
+url = "https://raw.githubusercontent.com/catppuccin/yazi/main/themes/mocha.toml"
+
+[".config/yazi/Catppuccin-mocha.tmTheme"]
+type = "file"
+url = "https://raw.githubusercontent.com/catppuccin/bat/main/themes/Catppuccin%20Mocha.tmTheme"
+
+["AppData/Roaming/bat/themes/Catppuccin Mocha.tmTheme"]
+type = "file"
+url = "https://raw.githubusercontent.com/catppuccin/bat/main/themes/Catppuccin%20Mocha.tmTheme"
+
+
+["Document/PowerShell/Modules/Catppuccin"]
+type = "git-repo"
+url = "https://github.com/catppuccin/powershell.git"
+
+[".config/delta/themes/catppuccin"]
+type = "git-repo"
+url = "https://github.com/catppuccin/delta.git"
+
+["AppData/Local/glow/Config/themes/catppuccin-mocha.json"]
+type = "file"
+url = "https://raw.githubusercontent.com/catppuccin/glamour/main/themes/catppuccin-mocha.json"
+
+[".config/qbittorrent/themes/catppuccin-mocha.qbtheme"]
+type = "file"
+url = "https://github.com/catppuccin/qbittorrent/raw/main/mocha.qbtheme"
+
+[".config/atac/key_bindings.toml"]
+type = "file"
+url = "https://raw.githubusercontent.com/Julien-cpsn/ATAC/main/example_resources/key_bindings/vim_key_bindings.toml"
+
+##########################################
+
+# GITS
+
+["obsidian/main"]
+type = "git-repo"
+url = "https://github.com/KevinNitroG/obsidian-vault-main"
+
+##########################################
+
+# UTILS
+
+[".githelpers"]
+type = "file"
+url = "https://raw.githubusercontent.com/stevearc/dotfiles/master/.githelpers"

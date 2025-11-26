@@ -1,0 +1,47 @@
+# https://alacritty.org/config-alacritty.html
+
+import = [
+    "~/AppData/Roaming/alacritty/catppuccin-alacritty/catppuccin-macchiato.toml"
+]
+live_config_reload = true
+
+[env]
+TERMINAL = "alacritty"
+
+[shell]
+program = "pwsh"
+args = ["-noLogo", "-WorkingDirectory C:/Users/kevinnitro/"]
+
+[window]
+padding = { x = 2, y = 2 }
+dynamic_padding = true
+decorations = "Full" # Full or None
+opacity = 1.0
+blur = true
+startup_mode = "Maximized"
+
+[scrolling]
+multiplier = 1
+
+[font]
+normal = { family = "JetBrainsMono Nerd Font", style = "Regular" }
+bold = { family = "JetBrainsMono Nerd Font", style = "Bold" }
+italic = { family = "JetBrainsMono Nerd Font", style = "Italic" }
+bold_italic = { family = "JetBrainsMono Nerd Font", style = "Bold Italic" }
+size = 13
+
+[colors]
+transparent_background_colors = false
+draw_bold_text_with_bright_colors = false
+
+[cursor]
+style = { shape = "Beam", blinking = "On" }
+vi_mode_style = {shape = "Block", blinking = "Off"}
+
+[terminal]
+osc52 = "CopyPaste"
+
+[keyboard]
+bindings = [
+  { key = "N", mods = "Control|Shift", action = "CreateNewWindow" },
+]
